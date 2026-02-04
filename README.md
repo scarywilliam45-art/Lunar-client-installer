@@ -1,12 +1,16 @@
-# Lunar-client-installer
-# Lunar Client Downloader
+# Lunar Client Mac Installer
 
-A lightweight script that downloads the official Lunar Client installer.
+This helps Mac users download Lunar Client easily.
+
+## How to use
+
+1. Click **Code → Download ZIP**
+2. Open the ZIP file
+3. Right-click `install-mac.sh`
+4. Click **Open**
+5. Install Lunar Client normally
 
 ## Disclaimer
-This project is NOT affiliated with Lunar Client or Moonsworth, LLC.
-Lunar Client is the property of Moonsworth, LLC.
-This repository does not contain Lunar Client files.
 
-## Usage
-Run the script for your operating system and follow the installer prompts.
+This project is NOT affiliated with Lunar Client or Moonsworth, LLC.
+This repository does NOT contain Lunar Client.
